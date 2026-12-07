@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"January Filter,January KPIs match independently calculated results",January KPI values matched,PASS,TC_001_January_Filter
+T02,Missing or empty input,"Empty or Missing Input,No misleading values or calculation errors",Blank KPIs and empty charts displayed without errors,PASS,TC_002_No_Data_Test
+T03,Constraint violation,"Invalid Date,Invalid date records excluded",9 date error records removed and 483 valid records retained,PASS,"TC_003_After_Date_Error_Removal
+TC_003_Before_Date_Error_Removal"
+T04,Reset Filters,Original KPI values restored,All slicers cleared and eight original KPI values restored,PASS,"TC_004_After_Reset
+TC_004_Before_Reset"
+T05,Task 02 KPI Reconciliation,All eight KPI values match,All eight KPIs matched at displayed precision,PASS,TC_005_KPI_Reconciliation
